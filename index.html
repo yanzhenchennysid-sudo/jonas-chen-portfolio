@@ -20,6 +20,7 @@
   <meta name="twitter:image" content="https://yanzhenchennysid-sudo.github.io/jonas-chen-portfolio/assets/portfolio/01-shenzhen-bay.jpg" />
   <link rel="canonical" href="https://yanzhenchennysid-sudo.github.io/jonas-chen-portfolio/" />
   <link rel="preload" as="image" href="assets/portfolio/01-shenzhen-bay.jpg" fetchpriority="high" />
+  <link rel="icon" type="image/png" href="assets/brand/jc-logo-reference.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,9 +35,11 @@
     .shell { max-width:1440px; margin:auto; padding:0 36px; }
     .topbar { position:fixed; z-index:10; inset:0 0 auto; mix-blend-mode:multiply; }
     .nav { height:88px; display:flex; align-items:center; justify-content:space-between; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
-    .brand { display:flex; gap:16px; align-items:center; font-weight:700; letter-spacing:.16em; }
-    .brand-mark { width:32px; height:32px; display:block; color:var(--ink); }
-    .brand-logo { width:100%; height:100%; display:block; }
+    .brand { display:flex; gap:18px; align-items:center; font-weight:500; letter-spacing:.2em; }
+    .brand-mark { width:32px; height:28px; display:block; color:var(--ink); background:url('assets/brand/jc-logo-reference.png') center/contain no-repeat; }
+    .brand-logo { width:100%; height:100%; display:none; }
+    .brand > span:last-child { font-family:Manrope,system-ui,sans-serif; font-size:12px; font-weight:500; letter-spacing:.2em; white-space:nowrap; }
+    html[lang="zh-CN"] .brand > span:last-child { letter-spacing:.1em; }
     .nav-links { display:flex; gap:34px; color:#4c4e49; }
     .nav-links a:hover { color:var(--accent); }
     .nav-work { position:relative; }
@@ -181,7 +184,7 @@
 </head>
 <body>
   <div class="page-transition" aria-hidden="true"></div>
-    <header class="topbar"><div class="shell nav"><a class="brand" href="#top"><span class="brand-mark"><img class="brand-logo" src="assets/brand/jonas-chen-monogram.svg" alt="Jonas Chen logo"></span><span data-i18n="brandName">JONAS CHEN / STUDIO</span></a><nav class="nav-links"><div class="nav-work"><a href="#work" data-i18n="navWorks">Works</a><div class="works-menu" id="works-menu"></div></div><a href="#studio" data-i18n="navStudio">Studio</a><a href="#contact" data-i18n="navContact">Contact</a></nav><div class="language-switcher" aria-label="Language"><button class="lang-btn" data-lang="zh">中</button><span>/</span><button class="lang-btn active" data-lang="en">EN</button></div><button class="menu" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">☰</button></div></header>
+    <header class="topbar"><div class="shell nav"><a class="brand" href="#top"><span class="brand-mark"><svg class="brand-logo" viewBox="0 0 120 100" role="img" aria-labelledby="brand-title brand-desc"><title id="brand-title">Jonas Chen logo</title><desc id="brand-desc">Interwoven JC monogram</desc><g fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18h30c14 0 21 7 21 21v18c0 22-12 36-31 36-14 0-24-9-27-21"/><path d="M101 31C90 20 77 15 63 15 41 15 26 32 26 55s16 40 37 40c15 0 28-6 38-18"/></g></svg></span><span data-i18n="brandName">JONAS CHEN / STUDIO</span></a><nav class="nav-links"><div class="nav-work"><a href="#work" data-i18n="navWorks">Works</a><div class="works-menu" id="works-menu"></div></div><a href="#studio" data-i18n="navStudio">Studio</a><a href="#contact" data-i18n="navContact">Contact</a></nav><div class="language-switcher" aria-label="Language"><button class="lang-btn" data-lang="zh">中</button><span>/</span><button class="lang-btn active" data-lang="en">EN</button></div><button class="menu" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">☰</button></div></header>
   <div class="mobile-menu" id="mobile-menu"><div class="mobile-menu-inner"><button class="mobile-works-toggle" type="button" aria-expanded="false" aria-controls="mobile-works-menu"><span data-i18n="navWorks">Works</span><span class="mobile-works-icon">+</span></button><div class="mobile-works-menu" id="mobile-works-menu"></div><a class="mobile-menu-link" href="#studio" data-i18n="navStudio">Studio</a><a class="mobile-menu-link" href="#contact" data-i18n="navContact">Contact</a></div></div>
   <main id="top">
     <section class="shell hero"><div><div class="eyebrow" data-i18n="heroEyebrow">Interior architecture · Shanghai / China</div><h1 data-i18n-html="heroTitle">Design<br><em>the life you want.</em></h1><p class="hero-copy" data-i18n="heroCopy">We start with your routines, feelings, and rhythms, using space to shape the life you want. Through restrained yet purposeful design, we create places that feel truly yours—for living, working, and gathering.</p></div><a class="hero-image" href="#work"><img src="assets/portfolio/01-shenzhen-bay.jpg" alt="Shenzhen Bay Tower C Project Office / 深圳湾超级总部基地 C 塔办公" fetchpriority="high" decoding="async"><div class="image-label"><span data-i18n="heroVideoLabel">Shenzhen Bay Tower C / Office</span><span data-i18n="scrollExplore">Scroll to explore ↓</span></div></a></section>
